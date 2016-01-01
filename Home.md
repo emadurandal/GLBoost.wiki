@@ -5,14 +5,14 @@ Welcome to the GLBoost wiki!
 - [x] Camera class
 - [x] Lambert、Phong
 - [x] Loading Obj file
-- [ ] Tweener Support（Camera、Light、Mesh, etc）
 - [x] User's Custom Shaders
+- [x] Scene Graph Support
+- [ ] Tweener Support（Camera、Light、Mesh, etc）
 - [ ] Geometry Instancing Support 
 - [ ] Skeletal Animation (FK)
 - [ ] Skinning Animation
 - [ ] Skeletal Animation (IK)
 - [ ] Adding Spot light
-- [ ] Scene Graph Support
 - [ ] Shadow Mapping Support
 - [ ] Deferred Shading Support
 - [ ] Image based lighting
