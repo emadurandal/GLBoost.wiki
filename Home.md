@@ -1,23 +1,36 @@
 Welcome to the GLBoost wiki!
 
-# RoadMap
-- [x] Drawing Polygons
-- [x] Camera class
-- [x] Lambert、Phong
-- [x] Loading Obj file
-- [x] User's Custom Shaders
-- [x] Scene Graph Support
-- [ ] Tweener Support（Camera、Light、Mesh, etc）
-- [ ] Geometry Instancing Support 
-- [ ] Skeletal Animation (FK)
-- [ ] Skinning Animation
-- [ ] Skeletal Animation (IK)
-- [ ] Adding Spot light
-- [ ] Shadow Mapping Support
-- [ ] Deferred Shading Support
-- [ ] Image based lighting
-- [ ] Physically based Global Ilumination
-- [ ] Supporting Multi-Timeline of each Element
-- [ ] Behavier Class (To Manage transitions between multiple timelines of an element. This is useful to support motion transition/blending of characters)
-- [ ] GLBoost Play Ground environment on web（Runstant based?）
-- [ ] Supporting Serialization and zip download of scene data which is made by the play ground envirenment
+# Introduction
+
+[ja] GLBoostは3DCGの各種実験を手早く行いたい３D研究者・ギーク向けのエンジンを目指して開発されています。
+     基本的にカスタマイズ性を重視していますが、CG初心者の人でも扱いやすいよう、高級APIも備えています。Three.jsなどのライブラリと同じ感覚で使うことが可能です。
+
+# Core Concept
+
+[ja] GLBoostは、低レイヤー、中レイヤーと、APIの抽象度が２つに分かれています（今後、さらに高レイヤーが追加予定です）。
+     中レイヤーでは、シーングラフ機構が提供され、さらにそれらがレンダラーと協調動作します。
+     このことにより、シーングラフにMeshやカメラ、ライトなどを追加するだけで、ほぼ自動的にレンダリング処理が行われます。
+     低レイヤーのみの利用では、基礎的なクラスの提供による支援はありますが、基本的にはユーザーがレンダリング機構を自作する必要があります。
+     そのため、GLBoostをまず試してみたいという方は、中レイヤーのAPIに触れることをお勧めします。
+
+[ja] 今後追加される高レイヤーAPIでは、マルチパス技法を使った高度なCG技法をワンタッチで有効にできるようになる予定です。
+
+| Layer | Description | Target Users |
+| --- | --- | --- |
+| Low | [ja] Geometryクラスや数学クラスなど、3Dをする上で行ないたくないルーチン処理を代行してくれるクラス群。これらを使い、ユーザーはレンダリング機構を独自に作る必要があります。 | 3D Geeks |
+| Middle | [ja] 中レイヤーでは、シーングラフ機構が提供され、さらにそれらがレンダラーと協調動作します。このことにより、シーングラフにMeshやカメラ、ライトなどを追加するだけで、ほぼ自動的にレンダリング処理が行われます。RenderPathクラスを使うことで、複雑なマルチパスレンダリングも可能です。 | 3D Geeks / Intermediate people |
+| High (Coming Soon) | [ja] 初心者向け。マルチパス技法を使った高度なCG技法をワンタッチで有効にできます。その詳細について、ユーザーは何も知る必要はありません。Unreal EngineやUnity、Three.jsを使っているのと同じ感覚で使えます。 | 3D Beginners |
+
+# What you can do using GLBoost
+
+* Scene graph based 3D scene structuring
+* You can compose your own shader of shader parts as lego bricks (Shader mixin approach).
+
+
+# Learning Path of GLBoost
+
+[ja] 何はともあれ、サンプルコードのソースを読むことです。
+     GLBoostはまだ開発初期段階で仕様が今後も変更される可能性がありますが、サンプルコードはその仕様変更に常に追従しています。
+     また、使い方がわからない場合は、GitterチャットにてGLBoost開発者である@emadurandalに直接質問することもできます。
+
+# Future of GLBoost
