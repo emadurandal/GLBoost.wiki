@@ -1,5 +1,3 @@
-Welcome to the GLBoost wiki!
-
 # Introduction
 
 [ja] GLBoostは3DCGの各種実験を手早く行いたい３D研究者・ギーク向けのエンジンを目指して開発されています。
@@ -31,6 +29,6 @@ Welcome to the GLBoost wiki!
 
 [ja] 何はともあれ、サンプルコードのソースを読むことです。
      GLBoostはまだ開発初期段階で仕様が今後も変更される可能性がありますが、サンプルコードはその仕様変更に常に追従しています。
-     また、使い方がわからない場合は、GitterチャットにてGLBoost開発者である@emadurandalに直接質問することもできます。
+     また、使い方がわからない場合は、[公式Gitterチャット](https://gitter.im/emadurandal/GLBoost?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)にてGLBoost開発者である@emadurandalに直接質問することもできます。
 
 # Future of GLBoost

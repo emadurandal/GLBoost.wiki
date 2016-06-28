@@ -1,5 +1,3 @@
-Welcome to the GLBoost wiki!
-
 # RoadMap
 - [x] Drawing Polygons
 - [x] Camera class
