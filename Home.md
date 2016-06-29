@@ -15,9 +15,9 @@
 
 | Layer | Description | Target Users |
 | --- | --- | --- |
-| Low | [ja]<br>Geometryクラスや数学クラスなど、3Dをする上で行ないたくない<br>ルーチン処理を代行してくれるクラス群。<br>これらを使い、ユーザーはレンダリング機構を独自に作る必要があります。 | 3D Geeks |
-| Middle | [ja]<br>中レイヤーでは、シーングラフ機構が提供され、さらにそれらが<br>レンダラーと協調動作します。このことにより、シーングラフにMeshやカメラ、<br>ライトなどを追加するだけで、ほぼ自動的にレンダリング処理が行われます。<br>RenderPathクラスを使うことで、複雑なマルチパスレンダリングも可能です。 | 3D Geeks / Intermediate people |
-| High (Coming Soon) | [ja]<br>初心者向け。マルチパス技法を使った高度なCG技法をワンタッチで<br>有効にできます。その詳細について、ユーザーは何も知る必要はありません。<br>Unreal EngineやUnity、Three.jsを使っているのと同じ感覚で使えます。 | 3D Beginners |
+| Low | [ja]<br>Geometryクラスや数学クラスなど、<br>3Dをする上で行ないたくないルーチン処理を<br>代行してくれるクラス群。<br>これらを使い、ユーザーはレンダリング機構を<br>独自に作る必要があります。 | 3D Geeks |
+| Middle | [ja]<br>中レイヤーでは、シーングラフ機構が提供され、<br>さらにそれらがレンダラーと協調動作します。<br>このことにより、シーングラフにMeshやカメラ、<br>ライトなどを追加するだけで、ほぼ自動的に<br>レンダリング処理が行われます。<br>RenderPathクラスを使うことで、複雑な<br>マルチパスレンダリングも可能です。 | 3D Geeks / Intermediate people |
+| High (Coming Soon) | [ja]<br>初心者向け。マルチパス技法を使った高度なCG技法を<br>ワンタッチで有効にできます。その詳細について、<br>ユーザーは何も知る必要はありません。<br>Unreal EngineやUnity、Three.jsを<br>使っているのと同じ感覚で使えます。 | 3D Beginners |
 
 # What you can do using GLBoost
 
